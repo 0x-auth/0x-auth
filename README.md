@@ -19,7 +19,7 @@
 | | What it is | Where |
 |---|---|---|
 | **kubectl lambda-g** | Krew plugin that scans a Kubernetes cluster for stranded resources across six dimensions (CPU, RAM, GPU core, GPU memory, IOPS, network). Merged into the krew index. | [lambda-g-scheduler](https://github.com/0x-auth/lambda-g-scheduler) |
-| **Lambda-G TSP optimizer** | Route-optimization engine and API; within 0.13% of LKH-3 on the benchmarks reported. | [lambda-g-optimizer.bitsabhi.com](https://lambda-g-optimizer.bitsabhi.com) |
+| **Lambda-G TSP optimizer** | Route-optimization engine and API; within 0.13% of LKH-3 on the benchmarks reported.| [lambda-g-optimizer.bitsabhi.com](https://lambda-g-optimizer.bitsabhi.com) |
 | **error-of** | error-of mirror run; `pip install error-of`. | [error-of](https://github.com/0x-auth/error-of) · [PyPI](https://pypi.org/project/error-of/) |
 | **BAZINGA** | Distributed AI system; `pip install bazinga-indeed`. | [bazinga-indeed](https://github.com/0x-auth/bazinga-indeed) · [PyPI](https://pypi.org/project/bazinga-indeed/) |
 | **Lambda-G-Schedular** | Lambda-G V3 scores nodes using a hybrid formula — for pressure and stranding. | [Lambda-G-Schedular](https://github.com/0x-auth/lambda-g-scheduler/) . [Dockerhub](https://hub.docker.com/repository/docker/bitsabhi/lambda-g-controller/) |
